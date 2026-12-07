@@ -37,7 +37,7 @@ Options de la configuration du plugin :
 ## Le widget cadran
 
 - **Arc du haut** : la puissance en direct.
-- **Arc du bas** : l'écart avec votre consommation habituelle à cette heure-ci, de −20 % à +20 %. Il est en vert sous l'habitude, en orange au-dessus.
+- **Arc du bas** : l'écart avec votre consommation habituelle à cette heure-ci, de −20 % à +20 %. Il est en vert sous l'habitude, en rouge au-dessus.
 - **Toucher le disque** fait défiler 4 vues :
   1. puissance, avec la courbe de la dernière heure ;
   2. kWh et coût du jour ;

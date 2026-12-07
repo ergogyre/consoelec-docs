@@ -39,7 +39,7 @@ Plugin configuration options:
 ## The dial widget
 
 - **Top arc**: live power.
-- **Bottom arc**: deviation from your usual consumption at this time of day, from −20 % to +20 %. It is green below your usual level, orange above.
+- **Bottom arc**: deviation from your usual consumption at this time of day, from −20 % to +20 %. It is green below your usual level, red above.
 - **Tapping the disc** cycles through 4 views:
   1. power, with the curve for the last hour;
   2. today's kWh and cost;
